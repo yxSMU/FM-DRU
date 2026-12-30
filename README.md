@@ -63,4 +63,4 @@ Reports use seeds 0–4 by default. If you trained only seed 0 for every configu
 
 [Experiment configurations](fmdru/experiments.py) · [Data and PCA](fmdru/data.py) · [quantum circuit and Adam](fmdru/circuit.py) · [MLP](fmdru/mlp.py) · [metrics and plots](fmdru/report.py).
 
-The first run downloads the public Keras dataset files over HTTPS under `data/`. Use `--data DIR` for another cache location. Offline users can supply the original `mnist/mnist.npz` or four Fashion-MNIST IDX gzip files under `fashion/` within that directory. The code fits PCA on training images only. Do not commit the data or run directories.
+MNIST and Fashion-MNIST are automatically downloaded to the `data/` directory upon first use. PCA is fitted exclusively on the training set.
